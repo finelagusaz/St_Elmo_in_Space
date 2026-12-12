@@ -1,0 +1,10 @@
+//meta info
+type,ghost
+name,真空のセントエルモ
+uuid,m7JJFY2Bv4USeAiQbwVkNw==
+sakura.name,スクルド
+kero.name,クルー
+craftman,Fine Lagusaz
+craftmanurl,https://blankrune.sakura.ne.jp/
+languages,Japanese
+tags,all-ages,original,sci-fi,robot
