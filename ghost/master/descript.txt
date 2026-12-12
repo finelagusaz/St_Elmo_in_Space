@@ -15,3 +15,6 @@ shiori,yaya.dll
 craftman,Fine Lagusaz
 craftmanw,Fine Lagusaz
 craftmanurl,https://blankrune.sakura.ne.jp/
+
+metainfo,https://raw.githubusercontent.com/finelagusaz/St_Elmo_in_Space/main/.ukagaka/
+githubrepo,https://github.com/finelagusaz/St_Elmo_in_Space
