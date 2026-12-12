@@ -14,7 +14,7 @@
 - ネットワーク更新の URL: http://blankrune.sakura.ne.jp/named/St_Elmo_in_Space/update/（`dic/normal/yaya_homeurl.dic` と `dic/emerg/yaya_homeurl.dic`）
 - 元にしたテンプレートやゴースト: konnoyayame
 - シェル: `shell/master`（Master）、`shell/master_large`（Master Large）
-- metainfo（metainfo-standard）: ルートの `.ukagaka/`（`descript.txt` と `icon.png`）。NAR とネットワーク更新に含め、GitHub の `main` にも同じものを置く。`ghost/master/descript.txt` の `metainfo` は `https://raw.githubusercontent.com/finelagusaz/St_Elmo_in_Space/main/.ukagaka/`、UUID は `m7JJFY2Bv4USeAiQbwVkNw==`（`uuid_base` は使わない）。この URL は変えない。末尾の `/` も含めて 1 文字でも変わると UUID が変わる（リポジトリ名、所有者、既定ブランチ名を変えたときも）。シェルの `descript.txt` には書かない
+- metainfo（metainfo-standard）: ルートの `.ukagaka/`（`descript.txt` のみ）。NAR とネットワーク更新に含め、GitHub の `main` にも同じものを置く。`ghost/master/descript.txt` の `metainfo` は `https://raw.githubusercontent.com/finelagusaz/St_Elmo_in_Space/main/.ukagaka/`、UUID は `m7JJFY2Bv4USeAiQbwVkNw==`（`uuid_base` は使わない）。この URL は変えない。末尾の `/` も含めて 1 文字でも変わると UUID が変わる（リポジトリ名、所有者、既定ブランチ名を変えたときも）。シェルの `descript.txt` には書かない
 
 ## ライセンス
 
